@@ -19,6 +19,7 @@ description: |-
   - Empty input objects: advance to RFC 2
   - 2027 maintenance grants
   - onError: "NULL"
+  - Fragment Arguments
 
   https://github.com/graphql/graphql-wg/blob/main/agendas/2026/12-Dec/03-wg-primary.md
 
