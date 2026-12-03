@@ -16,6 +16,7 @@ description: |-
 
   Agenda topics:
   - New WG/Foundation calendar system
+  - Overhauled, cross-project RFC tracker
   - Empty input objects: advance to RFC 2
   - 2027 maintenance grants
   - onError: "NULL"
